@@ -1,6 +1,8 @@
 ---
 name: cloud-finops-iac-pack
 description: "Orchestrates a cloud cost and infrastructure review: savings plan, IaC cost impact, backup and DR runbook, Well-Architected IaC review and Helm chart review. Use when the user asks for an integral review of cloud spend and infrastructure-as-code together."
+metadata:
+  version: "1.0.0"
 ---
 
 # Cloud FinOps + IaC Pack (lite orchestrator)
@@ -11,6 +13,14 @@ Routes an end-to-end review of cloud spend and infrastructure code to five compo
 
 - The user asks for a combined review of cloud cost, Terraform or Bicep, Helm charts and recovery.
 - The request mentions several areas at once: savings, IaC change impact, backups, architecture, charts.
+
+## When NOT to use
+
+- Only one concern: call finops-savings-plan, iac-cost-impact-review or helm-chart-review directly.
+- LLM spend: use llm-finops.
+- Secrets in IaC: use iac-secrets-review.
+- Plan delete and replace risks: use terraform-plan-review.
+- Applying changes in the cloud: every route is offline and file-based.
 
 ## Component skills (by name)
 
