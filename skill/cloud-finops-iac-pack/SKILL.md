@@ -39,7 +39,7 @@ Routes an end-to-end review of cloud spend and infrastructure code to five compo
 3. Run sk079 on the cost export, skipping components marked critical in step 2.
 4. Run sk080 on IaC changes, using the cost baseline from step 3.
 5. Run sk082 and sk083 on IaC and chart files.
-6. Merge findings into one report using `templates/report.md`. Record any skipped step and the reason.
+6. Merge findings into one report with these headings: top risks, savings table with source file, cost delta of the change, architecture and chart findings, skipped steps. Record any skipped step and the reason.
 
 ## Rules
 

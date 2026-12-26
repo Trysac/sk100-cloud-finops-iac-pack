@@ -19,6 +19,15 @@ Bought separately: USD 60. Bundle: USD 49. The paid pack adds the critical-compo
 
 Copy `skill/cloud-finops-iac-pack/` into your agent skills folder. Nothing to build.
 
+This skill is only a router: it decides which reviews apply and in what order, and holds none of their rules.
+Install the skills it calls, each from its own repository:
+
+- [finops-savings-plan](https://github.com/Trysac/sk079-finops-savings-plan)
+- [iac-cost-impact-review](https://github.com/Trysac/sk080-iac-cost-impact-review)
+- [backup-dr-restore-runbook](https://github.com/Trysac/sk081-backup-dr-restore-runbook)
+- [well-architected-iac-review](https://github.com/Trysac/sk082-well-architected-iac-review)
+- [helm-chart-review](https://github.com/Trysac/sk083-helm-chart-review)
+
 ## Usage
 
 ```
